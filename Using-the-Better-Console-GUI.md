@@ -7,11 +7,12 @@ This script has two options:
 # Changing how the GUI is toggled
 In the Source engine, which this console is inspired by, the developer console must be activated in the settings menu, and the key for toggling it can be rebound. BetterConsoleGUI doesn't support this by default, and so must be modified. You can do this by either:
 
-## Changing the BetterConsoleGUI script
+### Changing the BetterConsoleGUI script
 Go into the script and change the ShouldToggle function to whatever you want.
-## Overriding the BetterConsoleGUI class
+
+### Overriding the BetterConsoleGUI class
 Add a new C# script to your project named something like "MyConsoleGUI" or "<Game Name Here>ConsoleGUI".
 Open the script, and replace the line
 `class MyConsoleGUI : MonoBehaviour{` with `class MyConsoleGUI : BetterConsoleGUI{`.
 
-Remove the functions from the class and add a new function 'public override bool ShouldToggle()' and make is return true if you want to toggle the GUI.
+Remove the functions from the class and add a new function `public override bool ShouldToggle()` and make it return true if you want to toggle the GUI.
