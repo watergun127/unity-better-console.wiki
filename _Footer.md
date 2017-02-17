@@ -1,1 +1,1 @@
-[Return to Home](https://github.com/watergun127/unity-better-console/wiki/Home/)
+[Return to Home](https://github.com/watergun127/unity-better-console/wiki/Home/) | [My Twitter](twitter.com/theturboturnip/) | [My Website](theturboturnip.wordpress.com)
